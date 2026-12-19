@@ -10,12 +10,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0053-maximum-subarray) |
 | [0136-single-number](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0283-move-zeroes) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -24,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0217-contains-duplicate) |
 ## Two Pointers
 |  |
@@ -41,5 +44,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0217-contains-duplicate) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
