@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0050-powx-n) |
 ## Recursion
 |  |
