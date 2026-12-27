@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0137-single-number-ii) |
+| [0231-power-of-two](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0231-power-of-two) |
 ## Sorting
 |  |
 | ------- |
@@ -85,11 +86,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0326-power-of-three) |
 ## Recursion
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0326-power-of-three) |
 ## Prefix Sum
 |  |
