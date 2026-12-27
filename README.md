@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0283-move-zeroes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0704-binary-search) |
+| [1480-running-sum-of-1d-array](https://github.com/anshudev01/DSA-Journey-2027/tree/master/1480-running-sum-of-1d-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0238-product-of-array-except-self) |
+| [1480-running-sum-of-1d-array](https://github.com/anshudev01/DSA-Journey-2027/tree/master/1480-running-sum-of-1d-array) |
 ## Quicksort
 |  |
 | ------- |
