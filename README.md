@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0704-binary-search) |
 | [1480-running-sum-of-1d-array](https://github.com/anshudev01/DSA-Journey-2027/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/anshudev01/DSA-Journey-2027/tree/master/1512-number-of-good-pairs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0217-contains-duplicate) |
+| [1512-number-of-good-pairs](https://github.com/anshudev01/DSA-Journey-2027/tree/master/1512-number-of-good-pairs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0169-majority-element) |
+| [1512-number-of-good-pairs](https://github.com/anshudev01/DSA-Journey-2027/tree/master/1512-number-of-good-pairs) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -96,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0066-plus-one) |
 | [0231-power-of-two](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/anshudev01/DSA-Journey-2027/tree/master/0326-power-of-three) |
+| [1512-number-of-good-pairs](https://github.com/anshudev01/DSA-Journey-2027/tree/master/1512-number-of-good-pairs) |
 ## Recursion
 |  |
 | ------- |
